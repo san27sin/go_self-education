@@ -25,6 +25,10 @@ func main() {
 		lessons.RunLesson87()
 	case 88:
 		lessons.RunLesson88()
+	case 89:
+		lessons.RunLesson89()
+	case 90:
+		lessons.RunLesson90()
 	default:
 		fmt.Println("Такого урока нету")
 	}
