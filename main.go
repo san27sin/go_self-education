@@ -33,6 +33,10 @@ func main() {
 		lessons.RunLesson91()
 	case 9293:
 		lessons.RunLessons9293()
+	case 94:
+		lessons.RunLesson94()
+	case 95:
+		lessons.RunLesson95()
 	case 0:
 		lessons.RunTest()
 	default:
